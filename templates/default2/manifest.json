@@ -1,0 +1,19 @@
+{
+    "name": "小吾导航",
+    "short_name": "小吾导航",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "lang": "zh-CN",
+    "scope": "/",
+    "description": "小吾导航是一款开源书签管理器，界面简约，功能强大！",
+    "theme_color": "#2E6B4F",
+    "icons": [
+        {
+            "src": "/favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
