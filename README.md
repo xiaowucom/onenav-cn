@@ -34,7 +34,7 @@
 - 后台首页、主题设置、订阅页的推广横幅、交流群、作者博客、购买订阅、浏览器扩展等链接全部去掉；后台头像不再请求 Gravatar，改成本地首字母头像。
 - 登录页、过渡页、403 页的推广链接与外链图片去掉；快速添加页的 CDN 改成本地文件。
 - 图标字体（Font Awesome、Layui）已用 base64 内联进 CSS，仓库里只剩文本文件，可完整推送；占位图、站标全部换成 SVG。
-- 精简：删除未使用的 default / mobile / universal 主题与 mdui、Bootstrap 4、layer、jQuery-contextMenu 等静态库，文件数从 280 减到 133。
+- 精简：删除未使用的 default / mobile / universal 主题与 mdui、Bootstrap 4、layer、jQuery-contextMenu 等静态库，文件数从 280 减到 113。
 
 ## 功能
 
